@@ -6,6 +6,8 @@ The dataset covers **10,000 candidate applications** (Jan 2025 to Jul 2026) acro
 
 > **Data note:** the dataset is **synthetic** and was created for portfolio purposes. Names, IDs and figures do not represent real people or a real organisation.
 
+![Recruitment Analytics Dashboard: KPI cards, hiring funnel, monthly trend, source and recruiter performance](https://github.com/user-attachments/assets/9e71f227-6f9a-4f67-b43e-9fe2243a6fc3)
+
 ---
 
 ## What the dashboard answers
